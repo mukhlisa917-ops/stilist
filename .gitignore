@@ -1,0 +1,8 @@
+# Данные и служебные файлы — никогда не загружать на GitHub
+data/
+db.json
+backup-*.json
+*.json.tmp
+__pycache__/
+*.pyc
+.env
